@@ -67,7 +67,7 @@ Gem::Specification.new do |spec|
   spec.add_dependency 'dry-validation', '~> 1.10'
 
   spec.add_dependency 'dotenv', '>= 2.8', '< 4.0'
-  spec.add_dependency 'faraday', '>= 2.12.2', '< 2.16.0'
+  spec.add_dependency 'faraday', '>= 2.12.2', '< 2.17.0'
   # CSV processing for batch processing handlers (Ruby 3.4+ requires explicit csv gem)
   spec.add_dependency 'csv', '~> 3.3'
   # Concurrent execution support for BatchStepExecutionOrchestrator
